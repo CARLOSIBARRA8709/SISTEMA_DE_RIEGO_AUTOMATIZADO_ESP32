@@ -1,0 +1,2 @@
+# SISTEMA_DE_RIEGO_AUTOMATIZADO_ESP32
+Practica del Entregable 2
