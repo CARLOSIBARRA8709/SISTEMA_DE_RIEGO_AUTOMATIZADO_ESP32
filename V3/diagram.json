@@ -1,0 +1,429 @@
+{
+  "version": 1,
+  "author": "Velxio",
+  "editor": "wokwi",
+  "parts": [
+    {
+      "type": "board-velxio-esp32",
+      "id": "esp32",
+      "top": 0,
+      "left": 0,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-resistor-10k",
+      "id": "resistor_10k_1796616783846_jzrprux1f",
+      "top": -133,
+      "left": -271,
+      "rotate": 90,
+      "attrs": {
+        "value": "10000",
+        "power": "0.25"
+      }
+    },
+    {
+      "type": "wokwi-resistor-220",
+      "id": "resistor_220_1796616793409_tvpwp5gsc",
+      "top": 51,
+      "left": -334,
+      "rotate": 90,
+      "attrs": {
+        "value": "220",
+        "power": "0.25"
+      }
+    },
+    {
+      "type": "wokwi-diode",
+      "id": "diode_1796616826060_o2ajaixjp",
+      "top": -51,
+      "left": -647,
+      "rotate": 180,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-potentiometer",
+      "id": "potentiometer_1796616877707_0umbq9oz6",
+      "top": 32,
+      "left": -247,
+      "rotate": 270,
+      "attrs": {
+        "min": 0,
+        "max": 1023,
+        "value": 148,
+        "step": 1,
+        "startDegree": -135,
+        "endDegree": 135
+      }
+    },
+    {
+      "type": "wokwi-pro-dc-motor",
+      "id": "pro_dc_motor_1796616903186_b6gtmkt0q",
+      "top": -140,
+      "left": -633,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-mosfet-2n7000",
+      "id": "mosfet_2n7000_1796616929131_fchmfdq0n",
+      "top": -197,
+      "left": -318,
+      "rotate": 270,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-cap-elec-470u",
+      "id": "cap_elec_470u_1796617085177_r773xivji",
+      "top": -137,
+      "left": -748,
+      "rotate": 270,
+      "attrs": {
+        "value": "470u",
+        "voltage": "25"
+      }
+    },
+    {
+      "type": "wokwi-cap-100n",
+      "id": "cap_100n_1796617108187_wuuap588n",
+      "top": -73,
+      "left": -527,
+      "attrs": {
+        "value": "100n"
+      }
+    },
+    {
+      "type": "wokwi-lcd1602-i2c",
+      "id": "lcd1602_i2c_1796617188268_5q5mb1id7",
+      "top": 60,
+      "left": 187,
+      "attrs": {
+        "i2cAddress": "0x27",
+        "pins": "i2c",
+        "background": "green",
+        "color": "black",
+        "backlight": true
+      }
+    },
+    {
+      "type": "wokwi-power-supply",
+      "id": "power_supply_1796616963502_qhksqwzn8",
+      "top": -252,
+      "left": -500,
+      "attrs": {
+        "mode": "dc",
+        "voltage": "12",
+        "frequency": 50,
+        "currentLimit": 1
+      }
+    },
+    {
+      "type": "wokwi-breadboard",
+      "id": "breadboard_1796617849784_1e7egfv6q",
+      "top": -216,
+      "left": -352,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-breadboard-mini",
+      "id": "breadboard_mini_1796618230519_bn0c7obv4",
+      "top": -12,
+      "left": -300,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-pro-fuse",
+      "id": "pro_fuse_1796618989365_g5otxdme5",
+      "top": -272,
+      "left": -653,
+      "rotate": 270,
+      "attrs": {
+        "rating": "1"
+      }
+    },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "pushbutton_1796619526491_n3bezypht",
+      "top": 19,
+      "left": -112,
+      "attrs": {
+        "color": "red",
+        "pressed": false,
+        "label": "",
+        "xray": false
+      }
+    },
+    {
+      "type": "wokwi-power-supply",
+      "id": "power_supply_1796616847255_ni7fc348w",
+      "top": -15,
+      "left": -476,
+      "attrs": {
+        "mode": "dc",
+        "voltage": "5",
+        "frequency": 50,
+        "currentLimit": "0.5"
+      }
+    }
+  ],
+  "connections": [
+    [
+      "esp32:3V3",
+      "lcd1602_i2c_1796617188268_5q5mb1id7:VCC",
+      "#cc0000",
+      []
+    ],
+    [
+      "esp32:GND2",
+      "lcd1602_i2c_1796617188268_5q5mb1id7:GND",
+      "black",
+      []
+    ],
+    [
+      "esp32:21",
+      "lcd1602_i2c_1796617188268_5q5mb1id7:SDA",
+      "#22c55e",
+      []
+    ],
+    [
+      "esp32:22",
+      "lcd1602_i2c_1796617188268_5q5mb1id7:SCL",
+      "#22c55e",
+      []
+    ],
+    [
+      "power_supply_1796616963502_qhksqwzn8:GND",
+      "breadboard_1796617849784_1e7egfv6q:tn.1",
+      "black",
+      []
+    ],
+    [
+      "breadboard_1796617849784_1e7egfv6q:tn.2",
+      "breadboard_1796617849784_1e7egfv6q:bn.1",
+      "black",
+      []
+    ],
+    [
+      "breadboard_1796617849784_1e7egfv6q:8b.j",
+      "resistor_220_1796616793409_tvpwp5gsc:1",
+      "#FF00FF",
+      []
+    ],
+    [
+      "breadboard_1796617849784_1e7egfv6q:14b.j",
+      "breadboard_1796617849784_1e7egfv6q:8b.i",
+      "#0000cc",
+      []
+    ],
+    [
+      "resistor_10k_1796616783846_jzrprux1f:1",
+      "breadboard_1796617849784_1e7egfv6q:14t.b",
+      "",
+      [
+        "$bb"
+      ]
+    ],
+    [
+      "resistor_10k_1796616783846_jzrprux1f:2",
+      "breadboard_1796617849784_1e7egfv6q:14b.f",
+      "",
+      [
+        "$bb"
+      ]
+    ],
+    [
+      "breadboard_1796617849784_1e7egfv6q:tn.12",
+      "resistor_10k_1796616783846_jzrprux1f:1",
+      "black",
+      []
+    ],
+    [
+      "breadboard_1796617849784_1e7egfv6q:12t.a",
+      "breadboard_1796617849784_1e7egfv6q:tn.9",
+      "#0000cc",
+      []
+    ],
+    [
+      "mosfet_2n7000_1796616929131_fchmfdq0n:D",
+      "breadboard_1796617849784_1e7egfv6q:4t.d",
+      "",
+      [
+        "$bb"
+      ]
+    ],
+    [
+      "mosfet_2n7000_1796616929131_fchmfdq0n:G",
+      "breadboard_1796617849784_1e7egfv6q:8b.h",
+      "",
+      [
+        "$bb"
+      ]
+    ],
+    [
+      "mosfet_2n7000_1796616929131_fchmfdq0n:S",
+      "breadboard_1796617849784_1e7egfv6q:12t.d",
+      "",
+      [
+        "$bb"
+      ]
+    ],
+    [
+      "mosfet_2n7000_1796616929131_fchmfdq0n:D",
+      "pro_dc_motor_1796616903186_b6gtmkt0q:-",
+      "black",
+      []
+    ],
+    [
+      "pro_dc_motor_1796616903186_b6gtmkt0q:-",
+      "diode_1796616826060_o2ajaixjp:A",
+      "black",
+      []
+    ],
+    [
+      "pro_dc_motor_1796616903186_b6gtmkt0q:+",
+      "diode_1796616826060_o2ajaixjp:C",
+      "#cc0000",
+      []
+    ],
+    [
+      "cap_elec_470u_1796617085177_r773xivji:+",
+      "pro_dc_motor_1796616903186_b6gtmkt0q:+",
+      "#cc0000",
+      []
+    ],
+    [
+      "cap_elec_470u_1796617085177_r773xivji:−",
+      "pro_dc_motor_1796616903186_b6gtmkt0q:-",
+      "black",
+      []
+    ],
+    [
+      "cap_100n_1796617108187_wuuap588n:1",
+      "pro_dc_motor_1796616903186_b6gtmkt0q:-",
+      "black",
+      []
+    ],
+    [
+      "cap_100n_1796617108187_wuuap588n:2",
+      "pro_dc_motor_1796616903186_b6gtmkt0q:+",
+      "#cc0000",
+      []
+    ],
+    [
+      "pro_dc_motor_1796616903186_b6gtmkt0q:+",
+      "pro_fuse_1796618989365_g5otxdme5:1",
+      "#cc0000",
+      []
+    ],
+    [
+      "pro_fuse_1796618989365_g5otxdme5:2",
+      "power_supply_1796616963502_qhksqwzn8:SIG",
+      "#22c55e",
+      []
+    ],
+    [
+      "resistor_220_1796616793409_tvpwp5gsc:1",
+      "breadboard_mini_1796618230519_bn0c7obv4:1t.b",
+      "",
+      [
+        "$bb"
+      ]
+    ],
+    [
+      "resistor_220_1796616793409_tvpwp5gsc:2",
+      "breadboard_mini_1796618230519_bn0c7obv4:1b.f",
+      "",
+      [
+        "$bb"
+      ]
+    ],
+    [
+      "breadboard_1796617849784_1e7egfv6q:bp.16",
+      "breadboard_mini_1796618230519_bn0c7obv4:17t.a",
+      "#cc0000",
+      []
+    ],
+    [
+      "breadboard_1796617849784_1e7egfv6q:bn.16",
+      "breadboard_mini_1796618230519_bn0c7obv4:17t.b",
+      "black",
+      []
+    ],
+    [
+      "breadboard_mini_1796618230519_bn0c7obv4:13t.a",
+      "potentiometer_1796616877707_0umbq9oz6:VCC",
+      "#FF00FF",
+      []
+    ],
+    [
+      "breadboard_mini_1796618230519_bn0c7obv4:13t.b",
+      "potentiometer_1796616877707_0umbq9oz6:GND",
+      "#8B00FF",
+      []
+    ],
+    [
+      "pushbutton_1796619526491_n3bezypht:1.l",
+      "breadboard_mini_1796618230519_bn0c7obv4:17t.c",
+      "#22c55e",
+      []
+    ],
+    [
+      "pushbutton_1796619526491_n3bezypht:2.l",
+      "esp32:32",
+      "#22c55e",
+      []
+    ],
+    [
+      "power_supply_1796616847255_ni7fc348w:GND",
+      "breadboard_1796617849784_1e7egfv6q:bp.1",
+      "black",
+      []
+    ],
+    [
+      "power_supply_1796616847255_ni7fc348w:SIG",
+      "esp32:VIN",
+      "#cc0000",
+      []
+    ],
+    [
+      "power_supply_1796616847255_ni7fc348w:GND",
+      "esp32:GND",
+      "black",
+      []
+    ],
+    [
+      "potentiometer_1796616877707_0umbq9oz6:SIG",
+      "esp32:34",
+      "#22c55e",
+      []
+    ],
+    [
+      "resistor_220_1796616793409_tvpwp5gsc:2",
+      "esp32:25",
+      "#22c55e",
+      []
+    ],
+    [
+      "potentiometer_1796616877707_0umbq9oz6:GND",
+      "breadboard_mini_1796618230519_bn0c7obv4:11b.h",
+      "",
+      [
+        "$bb"
+      ]
+    ],
+    [
+      "potentiometer_1796616877707_0umbq9oz6:SIG",
+      "breadboard_mini_1796618230519_bn0c7obv4:11b.g",
+      "",
+      [
+        "$bb"
+      ]
+    ],
+    [
+      "potentiometer_1796616877707_0umbq9oz6:VCC",
+      "breadboard_mini_1796618230519_bn0c7obv4:11b.f",
+      "",
+      [
+        "$bb"
+      ]
+    ]
+  ]
+}
