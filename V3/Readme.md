@@ -1,1 +1,1 @@
-
+Se desarrolla la tercera versión del proyecto, en la cual se corrigen errores relacionados con la configuración de los pines de entrada y salida del ESP32, respetando las asignaciones establecidas en el esquemático eléctrico inicial. Asimismo, se incorpora la lógica de activación automática de la bomba de agua en función de las lecturas de humedad obtenidas mediante el potenciómetro, utilizado como simulador del sensor capacitivo. Finalmente, se integran mensajes de estado en la pantalla LCD para indicar si la bomba se encuentra activa o inactiva.
