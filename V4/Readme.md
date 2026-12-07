@@ -1,1 +1,1 @@
-
+Se desarrolla la versión final del proyecto, en la cual se implementa la funcionalidad de paro de emergencia, permitiendo detener el funcionamiento del sistema y desactivar la bomba de agua ante una posible falla. Asimismo, se incorpora la reactivación del sistema mediante una segunda pulsación del botón, restableciendo el control automático del riego. Además, se comprueba que los estados programados sean coherentes y que cada una de las funcionalidades opere correctamente.
